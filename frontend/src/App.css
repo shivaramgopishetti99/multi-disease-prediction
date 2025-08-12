@@ -1,0 +1,213 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f7f6; /* Default light gray, HomePage will override for its specific background */
+  min-height: 100vh;
+}
+
+.App {
+  width: 100%;
+  padding-top: 0; /* Ensure no top padding if navbar is sticky, HomePage uses its own padding */
+  box-sizing: border-box;
+  animation: fadeIn 1s ease-in-out; /* Optional: can be kept */
+}
+
+/* Removed spinning logo and header styles from default template */
+
+button {
+  font-family: 'Poppins', sans-serif;
+}
+
+.toggle-text {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.toggle-text button {
+  background: none;
+  color: #ff1493;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 14px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.toggle-text button:hover {
+  color: #c71585;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* General Form Styling (for Login, Signup, and other forms) */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 80px); /* Full height minus navbar, adjust 80px if navbar height changes */
+  padding: 20px; /* Padding for the area where forms are centered */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-wrapper {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px; /* Max width for forms like login/signup */
+  text-align: left;
+}
+
+.form-wrapper h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 600;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="number"],
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group input[type="password"]:focus,
+.form-group input[type="number"]:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #007bff; /* Highlight focus */
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+.form-link {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.form-link:hover {
+  text-decoration: underline;
+}
+
+.error-message {
+  color: red;
+  background-color: #ffebee; /* Light pink background for errors */
+  border: 1px solid red;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.success-message {
+  color: green;
+  background-color: #e8f5e9; /* Light green background for success */
+  border: 1px solid green;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Prediction Result Styling (can be shared or specific) */
+.prediction-result-container {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  text-align: left;
+  max-width: 600px; /* Or your desired max-width for prediction results */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.prediction-result-container h3 {
+  margin-top: 0;
+  color: #333;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.prediction-result-container p {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.prediction-result-container strong {
+  color: #007bff;
+}
+
+.disclaimer {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 15px;
+  text-align: center;
+  font-style: italic;
+}
+
+.loading-message {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.1rem;
+    color: #555;
+}

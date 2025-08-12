@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400px" height="300px" viewBox="0 0 400 300" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Doctor Illustration</title>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#F5F7FA" x="0" y="0" width="400" height="300"></rect>
+        <g transform="translate(100, 50)">
+            <!-- Heart Shape -->
+            <path d="M100,30 C60,10 0,40 0,100 C0,160 100,190 100,190 C100,190 200,160 200,100 C200,40 140,10 100,30" fill="#FF7E5F" fill-rule="nonzero"></path>
+            
+            <!-- Stethoscope -->
+            <path d="M70,120 C70,120 90,140 110,120 C130,100 150,120 150,120" stroke="#333333" stroke-width="4" stroke-linecap="round"></path>
+            <circle cx="150" cy="120" r="8" fill="#333333"></circle>
+            
+            <!-- Heartbeat Line -->
+            <path d="M40,90 L60,90 L70,70 L80,110 L90,90 L160,90" stroke="#333333" stroke-width="2" stroke-linecap="round"></path>
+            
+            <!-- Text -->
+            <text x="100" y="200" font-family="Arial" font-size="14" fill="#333333" text-anchor="middle">Heart Health</text>
+        </g>
+    </g>
+</svg>

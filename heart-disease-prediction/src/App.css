@@ -1,0 +1,59 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffd1dc, #ffe4e1);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.App {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Removed spinning logo and header styles from default template */
+
+button {
+  font-family: 'Poppins', sans-serif;
+}
+
+.toggle-text {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.toggle-text button {
+  background: none;
+  color: #ff1493;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 14px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.toggle-text button:hover {
+  color: #c71585;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

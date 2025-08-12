@@ -1,0 +1,96 @@
+/* frontend/src/components/Navbar.css */
+.navbar {
+  background-color: #f8f9fa;
+  height: 70px;
+  display: flex;
+  justify-content: space-between; /* Align logo left, links right */
+  align-items: center;
+  font-size: 1.1rem;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  border-bottom: 1px solid #e7e7e7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0 20px; /* Horizontal padding for the navbar */
+}
+
+.navbar-logo {
+  color: #333;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 1.8rem;
+  font-weight: bold;
+  /* margin-right: auto; /* Removed as parent .navbar handles spacing */
+}
+
+/* Styles for the <ul> element which has class="navbar-links" in Navbar.js */
+ul.navbar-links {
+  display: flex;
+  align-items: center;
+  list-style: none; /* Remove bullet points */
+  margin: 0;
+  padding: 0;
+}
+
+/* Styles for <li> elements inside ul.navbar-links */
+ul.navbar-links li {
+  margin-left: 1rem; /* Spacing between link items */
+}
+
+ul.navbar-links li:first-child {
+  margin-left: 0; /* No left margin for the first item in the group */
+}
+
+/* Styles for <a> tags inside ul.navbar-links li */
+ul.navbar-links li a {
+  color: #555;
+  text-decoration: none;
+  padding: 0.5rem 0.5rem; /* Padding around link text */
+  transition: color 0.3s ease-out;
+  font-weight: 500;
+  display: inline-block; /* Ensures padding is applied correctly */
+}
+
+ul.navbar-links li a:hover {
+  color: #007bff;
+}
+
+/* Styles for the logout button, which is inside an <li> */
+ul.navbar-links li .logout-button {
+  background-color: transparent;
+  color: #555;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 0.5rem; /* Consistent padding with links */
+  font-size: 1.1rem; /* Consistent font size with .navbar */
+  font-weight: 500;
+  font-family: inherit;
+  transition: color 0.3s ease-out;
+}
+
+ul.navbar-links li .logout-button:hover {
+  color: #007bff;
+}
+
+/* Mobile styles - placeholder for now, can be expanded */
+.menu-icon {
+  display: none; /* No hamburger menu icon by default */
+}
+
+@media screen and (max-width: 960px) {
+  .navbar {
+    padding: 0 15px; /* Adjust padding for smaller screens */
+    /* Consider flex-direction: column or other adjustments for mobile */
+  }
+  .navbar-logo {
+    font-size: 1.6rem;
+  }
+
+
+
+  ul.navbar-links li a,
+  ul.navbar-links li .logout-button {
+    padding: 0.8rem;
+    font-size: 1rem;
+  }
+}

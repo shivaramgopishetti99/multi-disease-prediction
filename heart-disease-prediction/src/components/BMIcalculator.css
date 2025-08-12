@@ -1,0 +1,68 @@
+/* BMI Panel Container */
+.bmi-panel {
+    position: sticky;
+    top: 20px;
+    width: 260px; /* Adjust width as needed */
+    background: #f0fdf4; /* Light green background */
+    border: 2px solid #4CAF50; /* Green border */
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(76, 175, 80, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Toggle Button for BMI */
+.bmi-toggle {
+    width: 100%;
+    background-color: #4CAF50; /* Green background */
+    color: white; /* White text */
+    padding: 10px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.bmi-toggle:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* BMI Calculator Content */
+.bmi-calculator-content {
+    margin-top: 10px; /* Space above the content */
+}
+
+/* Input Fields */
+.bmi-input {
+    width: 100%; /* Full width */
+    padding: 10px; /* Inner spacing */
+    margin-bottom: 10px; /* Space below each input */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Rounded corners */
+    box-sizing: border-box; /* Include padding in width */
+}
+
+/* Calculate Button */
+.bmi-calculate-button {
+    background-color: #007bff; /* Blue background */
+    color: white; /* White text */
+    padding: 10px; /* Inner spacing */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    width: 100%; /* Full width */
+}
+
+.bmi-calculate-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* BMI Result Text */
+.bmi-result {
+    font-weight: bold; /* Bold text */
+    color: #1b5e20; /* Dark green color */
+    font-size: 16px; /* Font size */
+    margin-top: 10px; /* Space above the result */
+}

@@ -1,0 +1,324 @@
+/* frontend/src/pages/CovidPredictionPage.css */
+
+.covid-form-wrapper {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 1000px;
+  text-align: left;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.covid-form-wrapper h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: 600;
+}
+
+.form-description {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #666;
+  font-size: 0.95rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Form sections styling */
+.form-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.form-section {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+  font-size: 1.2rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e6e6e6;
+}
+
+/* Grid layout for form fields */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.form-grid .form-group {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.form-group label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Tooltip styling */
+.tooltip-wrapper {
+  position: relative;
+  display: inline-flex;
+  margin-left: 6px;
+}
+
+.tooltip-icon {
+  color: #6c757d;
+  cursor: help;
+  font-size: 0.85rem;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  width: 200px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 8px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -100px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 0.8rem;
+  pointer-events: none;
+}
+
+.tooltip-text::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #333 transparent transparent transparent;
+}
+
+.tooltip-wrapper:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Select styling */
+.covid-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: white;
+  font-size: 0.95rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="6"><path d="M0 0l6 6 6-6z" fill="%23666"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 10px;
+}
+
+.covid-select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+  outline: none;
+}
+
+/* Submit button styling */
+.btn-submit {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  display: block;
+  margin: 30px auto 0;
+  font-weight: 500;
+  min-width: 200px;
+}
+
+.btn-submit:hover {
+  background-color: #357abd;
+}
+
+.btn-submit:disabled {
+  background-color: #a0c4e9;
+  cursor: not-allowed;
+}
+
+/* Prediction result styling */
+.prediction-result-container {
+  margin-top: 40px;
+  padding: 25px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border-left: 5px solid #4a90e2;
+}
+
+.prediction-result-container h3 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.result-badge {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.high-risk {
+  background-color: #ffebee;
+  color: #d32f2f;
+  border: 1px solid #ffcdd2;
+}
+
+.low-risk {
+  background-color: #e8f5e9;
+  color: #388e3c;
+  border: 1px solid #c8e6c9;
+}
+
+/* Probability bars */
+.probability-bars {
+  margin: 25px 0;
+}
+
+.probability-item {
+  margin-bottom: 15px;
+}
+
+.probability-label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.probability-bar-container {
+  height: 24px;
+  background-color: #e9ecef;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.probability-bar {
+  height: 100%;
+  border-radius: 12px;
+  transition: width 0.5s ease-out;
+}
+
+.probability-bar.covid {
+  background-color: #ff7675;
+}
+
+.probability-bar.no-covid {
+  background-color: #55efc4;
+}
+
+.probability-value {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #333;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-shadow: 0 0 2px rgba(255, 255, 255, 0.7);
+}
+
+/* Recommendation box */
+.recommendation-box {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-top: 25px;
+}
+
+.recommendation-box h4 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.recommendation-box ul {
+  padding-left: 20px;
+}
+
+.recommendation-box li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: #555;
+}
+
+.disclaimer {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #666;
+  background-color: #fff8e1;
+  padding: 12px;
+  border-radius: 5px;
+  border-left: 3px solid #ffc107;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .covid-form-wrapper {
+    max-width: 90%;
+    padding: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .covid-form-wrapper {
+    max-width: 95%;
+    padding: 20px;
+  }
+  
+  .section-title {
+    font-size: 1.1rem;
+  }
+  
+  .tooltip-text {
+    width: 180px;
+    margin-left: -90px;
+  }
+}

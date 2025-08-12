@@ -1,0 +1,68 @@
+/* Container styles */
+.prediction-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+    background: linear-gradient(135deg, #d4f1dc 0%, #a0c4ff 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Title */
+  .prediction-page h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2d3748; /* dark gray */
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  
+  /* Buttons container */
+  .prediction-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    width: 100%;
+    max-width: 900px;
+  }
+  
+  /* Button base style */
+  .prediction-button {
+    padding: 18px 32px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Specific button colors */
+  .prediction-button.heart {
+    background-color: #2f855a; /* green */
+  }
+  
+  .prediction-button.heart:hover {
+    background-color: #276749; /* darker green */
+  }
+  
+  .prediction-button.covid {
+    background-color: #3182ce; /* blue */
+  }
+  
+  .prediction-button.covid:hover {
+    background-color: #2b6cb0; /* darker blue */
+  }
+  
+  .prediction-button.diabetes {
+    background-color: #e53e3e; /* red */
+  }
+  
+  .prediction-button.diabetes:hover {
+    background-color: #c53030; /* darker red */
+  }
+  
